@@ -12,7 +12,7 @@ Int Link  `[[Int Link Text|URL]]`
 
 Image `![Alt](URL)`
 
-Bold `**B**`
+Bold `**b**`
 
 Italic `_i_`
 
