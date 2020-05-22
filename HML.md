@@ -57,7 +57,9 @@ endif <>
 
 Repeat loop
 
-Parallel processing -- S -->
+Vertical/Horizontal vertical/horizontal
+
+Parallel processing - S -|
 
 Notes note:
 
@@ -78,3 +80,6 @@ output2 -[]
 }
 
 Swimlanes |lane name|
+
+          |lane name|
+          
